@@ -1,6 +1,6 @@
 # Welcome to the TankGame wiki!
 ## There is some screenshot。
-### **_1.java _**
+### 1._**java**_
 
 ***
 
