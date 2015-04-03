@@ -1,5 +1,5 @@
 # Welcome to the TankGame wiki!
-## There is some screenshot。
+[There is some screenshot。](http://yfor.sinaapp.com/)
 ### 1._**java**_
 
 ***
